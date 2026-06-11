@@ -1,0 +1,12 @@
+[project]
+name = "triage-buddy-sut"
+version = "0.1.0"
+description = "Triage Buddy — System Under Test for the QA Engineer challenge."
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic>=2.11",
+    "litellm>=1.55",
+    "python-dotenv>=1.0",
+]
